@@ -102,7 +102,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/msm8953-common/proprietary/vendor/radio/qcril_database/upgrade/9_version_update_ecc_table.sql:$(TARGET_COPY_OUT_VENDOR)/radio/qcril_database/upgrade/9_version_update_ecc_table.sql
 
 PRODUCT_PACKAGES += \
-    com.qualcomm.qti.dpm.api@1.0_vendor \
     libEGL_adreno \
     libGLESv1_CM_adreno \
     libGLESv2_adreno \
@@ -113,112 +112,43 @@ PRODUCT_PACKAGES += \
     libC2D2 \
     libCB \
     libOpenCL \
-    libQSEEComAPI \
     libacdb-fts \
     libacdbloader \
     libacdbrtac \
     libadiertac \
     libadreno_utils \
-    libadsp_default_listener \
     libadsprpc \
     libaudcal \
-    libaudio_log_utils \
-    libaudioalsa \
-    libaudioconfigstore \
-    libaudioparsers \
     libc2d30-a3xx \
     libc2d30_bltlib \
-    libcne \
-    libcneapiclient \
-    libcneoplookup \
     libdiag \
-    libdisp-aba \
-    libdpmqmihal \
-    libdsutils \
     libfastcvadsp_stub \
     libfastcvopt \
     libgcs-calwrapper \
     libgcs-ipc \
     libgcs-osal \
     libgcs \
-    libgpustats \
     libgsl \
     libhdr_tm \
-    libidl \
     liblistensoundmodel2 \
     libllvm-glnext \
     libllvm-qcom \
-    libmdmdetect \
-    libmdsprpc \
-    libminksocket \
     libmm-hdcpmgr \
-    libperipheral_client \
     libpvr \
-    libqcci_legacy \
-    libqdi \
-    libqdp \
-    libqmi \
     libqmi_cci \
-    libqmi_client_helper \
-    libqmi_client_qmux \
     libqmi_common_so \
-    libqmi_csi \
     libqmi_encdec \
-    libqmi_legacy \
-    libqmiservices \
-    libqrtr \
     libqtigef \
-    libscalar \
-    libsdm-color \
-    libsdm-diag \
-    libsdm-disp-vndapis \
-    libsdmextension \
-    libsdsprpc \
     libsensor1 \
-    libsensor_reg \
     libthermalclient \
-    libtinyxml2_1 \
-    libwms \
-    libwvdrmengine \
-    sensors.ssc \
-    vendor.display.color@1.0 \
-    vendor.display.color@1.1 \
-    vendor.display.color@1.2 \
-    vendor.display.postproc@1.0 \
-    vendor.qti.data.factory@2.0 \
-    vendor.qti.data.factory@2.1 \
-    vendor.qti.data.factory@2.2 \
-    vendor.qti.data.factory@2.3 \
-    vendor.qti.data.mwqem@1.0 \
-    vendor.qti.data.slm@1.0 \
-    vendor.qti.hardware.data.cne.internal.api@1.0 \
-    vendor.qti.hardware.data.cne.internal.constants@1.0 \
-    vendor.qti.hardware.data.cne.internal.server@1.0 \
-    vendor.qti.hardware.data.connection@1.0 \
-    vendor.qti.hardware.data.connection@1.1 \
-    vendor.qti.hardware.data.dynamicdds@1.0 \
-    vendor.qti.hardware.data.iwlan@1.0 \
-    vendor.qti.hardware.data.latency@1.0 \
-    vendor.qti.hardware.data.lce@1.0 \
-    vendor.qti.hardware.data.qmi@1.0 \
     vendor.qti.hardware.dsp@1.0 \
-    vendor.qti.hardware.mwqemadapter@1.0 \
-    vendor.qti.hardware.qdutils_disp@1.0 \
-    vendor.qti.hardware.slmadapter@1.0 \
-    vendor.qti.hardware.tui_comm@1.0 \
-    vendor.qti.ims.rcsconfig@1.0_vendor \
-    vendor.qti.ims.rcsconfig@1.1_vendor \
-    vendor.qti.ims.rcsconfig@2.0_vendor \
-    vendor.qti.ims.rcsconfig@2.1_vendor \
-    vendor.qti.latency@2.0 \
-    vendor.qti.latency@2.1 \
     libadm \
     libadpcmdec \
     libdrc \
     libsmwrapper \
     libsurround_3mic_proc \
-    libvqzip \
     com.qualcomm.qti.ant@1.0 \
+    com.qualcomm.qti.dpm.api@1.0_vendor \
     com.qualcomm.qti.imscmservice@1.0 \
     com.qualcomm.qti.imscmservice@2.0 \
     com.qualcomm.qti.imscmservice@2.1 \
@@ -250,16 +180,30 @@ PRODUCT_PACKAGES += \
     lib-uceservice \
     libGPreqcancel \
     libGPreqcancel_svc \
+    libQSEEComAPI \
     libStDrvInt \
+    libadsp_default_listener \
+    libaudio_log_utils \
+    libaudioalsa \
+    libaudioconfigstore \
+    libaudioparsers \
     libbt-hidlclient \
     libbtnv \
+    libcne \
+    libcneapiclient \
+    libcneoplookup \
     libcneqmiutils \
     libconfigdb \
     libdataitems \
+    libdisp-aba \
+    libdpmqmihal \
     libdrmfs \
     libdrmtime \
     libdsi_netctrl \
+    libdsutils \
     libgdtap \
+    libgpustats \
+    libidl \
     libizat_client_api \
     libizat_core \
     liblbs_core \
@@ -269,6 +213,9 @@ PRODUCT_PACKAGES += \
     liblowi_client \
     liblowi_wifihal \
     liblqe \
+    libmdmdetect \
+    libmdsprpc \
+    libminksocket \
     libnetmgr \
     libnetmgr_common \
     libnetmgr_nr_fusion \
@@ -277,10 +224,21 @@ PRODUCT_PACKAGES += \
     liboemaids_vendor \
     libpdmapper \
     libpdnotifier \
+    libperipheral_client \
+    libqcci_legacy \
     libqcmaputils \
     libqcrilFramework \
+    libqdi \
     libqdma_file_agent \
+    libqdp \
     libqisl \
+    libqmi \
+    libqmi_client_helper \
+    libqmi_client_qmux \
+    libqmi_csi \
+    libqmi_legacy \
+    libqmiservices \
+    libqrtr \
     libqsocket \
     librcc \
     libril-qc-hal-qmi \
@@ -291,8 +249,15 @@ PRODUCT_PACKAGES += \
     libril-qcril-hook-oem \
     librilqmiservices \
     librpmb \
+    libscalar \
+    libsdm-color \
+    libsdm-diag \
+    libsdm-disp-vndapis \
+    libsdmextension \
+    libsdsprpc \
     libsecureui \
     libsecureui_svcsock \
+    libsensor_reg \
     libsettings \
     libslimclient \
     libsoc_helper \
@@ -301,13 +266,27 @@ PRODUCT_PACKAGES += \
     libthermalfeature \
     libthermalioctl \
     libtime_genoff \
+    libtinyxml2_1 \
+    libwms \
     libwqe \
     libwvhidl \
     libxml \
     libxtadapter \
+    libwvdrmengine \
     qcrild_librilutils \
     qtibus \
     qtimutex \
+    sensors.ssc \
+    vendor.display.color@1.0 \
+    vendor.display.color@1.1 \
+    vendor.display.color@1.2 \
+    vendor.display.postproc@1.0 \
+    vendor.qti.data.factory@2.0 \
+    vendor.qti.data.factory@2.1 \
+    vendor.qti.data.factory@2.2 \
+    vendor.qti.data.factory@2.3 \
+    vendor.qti.data.mwqem@1.0 \
+    vendor.qti.data.slm@1.0 \
     vendor.qti.gnss@1.0 \
     vendor.qti.gnss@1.1 \
     vendor.qti.gnss@1.2 \
@@ -318,7 +297,19 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.alarm@1.0 \
     vendor.qti.hardware.bluetooth_sar@1.0 \
     vendor.qti.hardware.bluetooth_sar@1.1 \
+    vendor.qti.hardware.data.cne.internal.api@1.0 \
+    vendor.qti.hardware.data.cne.internal.constants@1.0 \
+    vendor.qti.hardware.data.cne.internal.server@1.0 \
+    vendor.qti.hardware.data.connection@1.0 \
+    vendor.qti.hardware.data.connection@1.1 \
+    vendor.qti.hardware.data.dynamicdds@1.0 \
+    vendor.qti.hardware.data.iwlan@1.0 \
+    vendor.qti.hardware.data.latency@1.0 \
+    vendor.qti.hardware.data.lce@1.0 \
+    vendor.qti.hardware.data.qmi@1.0 \
     vendor.qti.hardware.fm@1.0 \
+    vendor.qti.hardware.mwqemadapter@1.0 \
+    vendor.qti.hardware.qdutils_disp@1.0 \
     vendor.qti.hardware.radio.am@1.0 \
     vendor.qti.hardware.radio.ims@1.0 \
     vendor.qti.hardware.radio.ims@1.1 \
@@ -346,12 +337,20 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.radio.uim_remote_client@1.1 \
     vendor.qti.hardware.radio.uim_remote_client@1.2 \
     vendor.qti.hardware.radio.uim_remote_server@1.0 \
+    vendor.qti.hardware.slmadapter@1.0 \
+    vendor.qti.hardware.tui_comm@1.0 \
     vendor.qti.ims.callcapability@1.0_vendor \
     vendor.qti.ims.callinfo@1.0_vendor \
     vendor.qti.ims.factory@1.0 \
     vendor.qti.ims.factory@1.1 \
+    vendor.qti.ims.rcsconfig@1.0_vendor \
+    vendor.qti.ims.rcsconfig@1.1_vendor \
+    vendor.qti.ims.rcsconfig@2.0_vendor \
+    vendor.qti.ims.rcsconfig@2.1_vendor \
     vendor.qti.imsrtpservice@3.0-service-Impl \
     vendor.qti.imsrtpservice@3.0_vendor \
+    vendor.qti.latency@2.0 \
+    vendor.qti.latency@2.1 \
     vendor_lib_rfsa_adsp_dirac_resource_dar \
     vendor_lib_rfsa_adsp_libFastRPC_AUE_Forward_skel_so \
     vendor_lib_rfsa_adsp_libFastRPC_UTF_Forward_Qtc2_skel_so \
@@ -366,20 +365,20 @@ PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_libfastcvadsp_so \
     vendor_lib_rfsa_adsp_libfastcvadsp_skel_so \
     com.qualcomm.qti.dpm.api@1.0 \
-    libdiag_system \
-    libdpmctmgr \
-    libdpmfdmgr \
-    libdpmframework \
-    libdpmtcm \
-    vendor.qti.diaghal@1.0 \
-    vendor.qti.hardware.camera.device@1.0 \
     lib-imscamera \
     lib-imsvideocodec \
     lib-imsvt \
     lib-imsvtextutils \
     lib-imsvtutils \
+    libdiag_system \
+    libdpmctmgr \
+    libdpmfdmgr \
+    libdpmframework \
+    libdpmtcm \
     libimscamera_jni \
     libimsmedia_jni \
+    vendor.qti.diaghal@1.0 \
+    vendor.qti.hardware.camera.device@1.0 \
     vendor.qti.imsrtpservice@3.0 \
     CneApp \
     IWlanService \
