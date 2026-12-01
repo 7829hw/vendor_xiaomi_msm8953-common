@@ -102,16 +102,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/msm8953-common/proprietary/vendor/radio/qcril_database/upgrade/9_version_update_ecc_table.sql:$(TARGET_COPY_OUT_VENDOR)/radio/qcril_database/upgrade/9_version_update_ecc_table.sql
 
 PRODUCT_PACKAGES += \
-    libEGL_adreno \
-    libGLESv1_CM_adreno \
-    libGLESv2_adreno \
-    libq3dtools_adreno \
-    libq3dtools_esx \
-    vulkan.adreno \
-    vulkan.pastel \
     libC2D2 \
-    libCB \
-    libOpenCL \
     libacdb-fts \
     libacdbloader \
     libacdbrtac \
@@ -129,12 +120,7 @@ PRODUCT_PACKAGES += \
     libgcs-osal \
     libgcs \
     libgsl \
-    libhdr_tm \
     liblistensoundmodel2 \
-    libllvm-glnext \
-    libllvm-qcom \
-    libmm-hdcpmgr \
-    libpvr \
     libqmi_cci \
     libqmi_common_so \
     libqmi_encdec \
@@ -158,12 +144,19 @@ PRODUCT_PACKAGES += \
     com.qualcomm.qti.uceservice@2.2 \
     com.qualcomm.qti.uceservice@2.3 \
     eglSubDriverAndroid \
+    libEGL_adreno \
+    libGLESv1_CM_adreno \
+    libGLESv2_adreno \
+    libq3dtools_adreno \
+    libq3dtools_esx \
     android.hardware.bluetooth@1.0-impl-qti \
     vendor.qti.gnss@3.0-impl \
     vendor.qti.hardware.alarm@1.0-impl \
     vendor.qti.hardware.bluetooth_sar@1.1-impl \
     vendor.qti.hardware.btconfigstore@1.0-impl \
     vendor.qti.hardware.btconfigstore@2.0-impl \
+    vulkan.adreno \
+    vulkan.pastel \
     lib-imsSDP \
     lib-imscmservice \
     lib-imsdpl \
@@ -178,8 +171,10 @@ PRODUCT_PACKAGES += \
     lib-rtpsl \
     lib-siputility \
     lib-uceservice \
+    libCB \
     libGPreqcancel \
     libGPreqcancel_svc \
+    libOpenCL \
     libQSEEComAPI \
     libStDrvInt \
     libadsp_default_listener \
@@ -203,10 +198,13 @@ PRODUCT_PACKAGES += \
     libdsutils \
     libgdtap \
     libgpustats \
+    libhdr_tm \
     libidl \
     libizat_client_api \
     libizat_core \
     liblbs_core \
+    libllvm-glnext \
+    libllvm-qcom \
     libloc_api_v02 \
     liblocationservice \
     liblocationservice_glue \
@@ -216,6 +214,7 @@ PRODUCT_PACKAGES += \
     libmdmdetect \
     libmdsprpc \
     libminksocket \
+    libmm-hdcpmgr \
     libnetmgr \
     libnetmgr_common \
     libnetmgr_nr_fusion \
@@ -225,6 +224,7 @@ PRODUCT_PACKAGES += \
     libpdmapper \
     libpdnotifier \
     libperipheral_client \
+    libpvr \
     libqcci_legacy \
     libqcmaputils \
     libqcrilFramework \
@@ -436,7 +436,5 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     system_ext_priv-app_ims_lib_arm64_libimscamera_jni_so \
     system_ext_priv-app_ims_lib_arm64_libimsmedia_jni_so \
-    vendor_lib_libEGL_adreno_so \
-    vendor_lib_libq3dtools_adreno_so \
     vendor_lib64_libEGL_adreno_so \
     vendor_lib64_libq3dtools_adreno_so
